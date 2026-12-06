@@ -15,6 +15,10 @@ redirect_from:
 
 {% include_relative includes/research.md %}
 
+{% include_relative includes/building.md %}
+
+{% include_relative includes/ai-for-math.md %}
+
 {% include_relative includes/teach.md %}
 
 {% include_relative includes/pub.md %}
