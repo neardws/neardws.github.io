@@ -1,4 +1,4 @@
-# 🧮 AI for Math
+## 🧮 AI for Math
 
 Work on formalization and computational experiments related to mathematical conjectures (Lean 4 and computational checks).
 
