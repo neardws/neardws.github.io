@@ -59,6 +59,7 @@ Xincao (Neil) Xu (Chinese character 许新操 or 許新操) is currently an Asso
 He received the Ph.D. degree in computer science from the College of Computer Science, Chongqing University (<a href="https://www.cqu.edu.cn" class="no-underline">CQU</a>), Chongqing, China, in 2023.
 From 2023 to 2025, he was a Postdoctoral Research Fellow with the Shenzhen Institute for Advanced Study, UESTC.
 His research interests include edge intelligence, agentic AI, and agentic RL.
+Alongside his academic research, he is a co-founder of <a href="https://beastry.app" class="no-underline">Beastry</a>, an open-source software community, and is also interested in AI for Math.
 He has authored and co-authored more than 20 papers with total google scholar <a href='https://scholar.google.com/citations?user=DK5avZUAAAAJ'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FNeardws%2Fneardws.github.io@google-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=Citations"></a>.
 He received the Outstanding Ph.D. Dissertation Award from the Asia-Pacific Association of Cognitive Intelligence in 2025, several Best Paper Awards at IEEE international conferences, and multiple Best Paper Finalist honors.
 He has been recognized as a Shenzhen High-Level Talent since December 2025.

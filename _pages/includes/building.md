@@ -1,0 +1,9 @@
+<!-- Explicit id: the wrench emoji includes a variation selector, which kramdown would otherwise leave in the automatic anchor. -->
+# 🛠️ Building
+{: id="-building"}
+
+This is software I build myself or for the open-source community, mainly through [Beastry](https://beastry.app), an open-source software community.
+
+- **Stow** — A native macOS archive tool: browse, preview, extract, and pack many archive formats. Free and open source. <a class="no-underline" href="https://beastry.app/stow/"><img alt="Product page" src="https://img.shields.io/badge/-Product_page-9cf?style=flat&amp;logo=googlechrome&amp;logoColor=1a73e8"></a> <a class="no-underline" href="https://github.com/Beastry/stow"><img alt="GitHub" src="https://img.shields.io/badge/-GitHub-f6f6f6?style=flat&amp;logo=github&amp;logoColor=181717"></a>
+- **MijiaBar** — Mi Home menu bar app for macOS: see and control Mi Home devices from the menu bar, or hand them to an agent through the CLI and MCP. Unofficial; not affiliated with Xiaomi. <a class="no-underline" href="https://beastry.app/mijiabar/"><img alt="Product page" src="https://img.shields.io/badge/-Product_page-9cf?style=flat&amp;logo=googlechrome&amp;logoColor=1a73e8"></a> <a class="no-underline" href="https://github.com/Beastry/MijiaBar"><img alt="GitHub" src="https://img.shields.io/badge/-GitHub-f6f6f6?style=flat&amp;logo=github&amp;logoColor=181717"></a>
+- **Octoshot (一酱)** — A native macOS screenshot app with on-device AI (region/window/fullscreen/scrolling capture, and related paper/LaTeX tools). <a class="no-underline" href="https://beastry.app/octoshot/en/"><img alt="Product page" src="https://img.shields.io/badge/-Product_page-9cf?style=flat&amp;logo=googlechrome&amp;logoColor=1a73e8"></a> <a class="no-underline" href="https://github.com/Beastry/Octoshot"><img alt="GitHub" src="https://img.shields.io/badge/-GitHub-f6f6f6?style=flat&amp;logo=github&amp;logoColor=181717"></a>

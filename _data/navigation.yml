@@ -15,6 +15,9 @@ main:
   - title: "Research"
     url: "/#-research"
 
+  - title: "Building"
+    url: "/#-building"
+
   - title: "Teaching"
     url: "/#-teaching"
 
