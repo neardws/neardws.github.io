@@ -514,25 +514,5 @@
     "graduation_year": null,
     "dissertation_title": null,
     "first_job": null
-  },
-  {
-    "id": "fudiwen",
-    "name_en": "Diwen Fu",
-    "name_cn": "付迪文",
-    "degree": "B.S.",
-    "field": "Computer Science",
-    "institution": "Southwest Jiaotong University",
-    "co_advisor": {
-      "name": "Penglin Dai",
-      "title": "Prof.",
-      "institution": "Southwest Jiaotong University"
-    },
-    "github": "funw25",
-    "email": "2556658581@qq.com",
-    "status": "current",
-    "start_year": 2025,
-    "graduation_year": null,
-    "dissertation_title": null,
-    "first_job": null
   }
 ]
