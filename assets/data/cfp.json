@@ -1,21 +1,6 @@
 {
-  "updated_at": "2026-12-13T20:32:19Z",
+  "updated_at": "2026-12-14T23:46:24Z",
   "conferences": [
-    {
-      "title": "ISCA",
-      "description": "International Symposium on Computer Architecture",
-      "sub": "DS",
-      "sub_name": "Computer Architecture",
-      "ccf_rank": "A",
-      "link": "https://iscaconf.org/isca2027/",
-      "abstract_deadline": "2026-12-06 23:59:59",
-      "deadline": "2026-12-13 23:59:59",
-      "timezone": "AoE",
-      "date": "June 5-9, 2027",
-      "place": "Atlanta, Georgia, USA",
-      "year": 2027,
-      "is_future": true
-    },
     {
       "title": "ACL",
       "description": "Annual Meeting of the Association for Computational Linguistics",
