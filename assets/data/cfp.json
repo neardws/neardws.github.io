@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:06:56Z",
+  "updated_at": "2026-12-23T12:49:59Z",
   "conferences": [
     {
       "title": "ACL",
@@ -73,6 +73,21 @@
       "timezone": "AoE",
       "date": "August 8 - 12, 2027",
       "place": "Bangkok, Thailand",
+      "year": 2027,
+      "is_future": true
+    },
+    {
+      "title": "ICCV",
+      "description": "IEEE International Conference on Computer Vision",
+      "sub": "AI",
+      "sub_name": "Artificial Intelligence",
+      "ccf_rank": "A",
+      "link": "https://iccv.thecvf.com/Conferences/2027",
+      "abstract_deadline": "2027-03-04 23:59:59",
+      "deadline": "2027-03-11 23:59:59",
+      "timezone": "AoE",
+      "date": "October 5-7, 2027",
+      "place": "Hong Kong, China",
       "year": 2027,
       "is_future": true
     },
